@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link href="dist/output.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <header class="bg-white backdrop-blur-md sticky top-0 z-50 border-b border-gray-100">
+        <nav aria-label="Global" class="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8">
+            <div class="flex lg:flex-1">
+                <a href="#" class="-m-1.5 p-1.5 font-bold text-2xl text-gray-800">
+                    Deter<span class="text-red-500">math.</span>
+
+                </a>
+            </div>
+            <div class="flex lg:hidden">
+                <button type="button" command="show-modal" commandfor="mobile-menu"
+                    class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700">
+                    <span class="sr-only">Open main menu</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon"
+                        aria-hidden="true" class="size-6">
+                        <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+            <el-popover-group class="hidden lg:flex lg:gap-x-12">
+
+
+                <a href="#tentang" class="text-sm/6 font-semibold text-gray-900">Tentang</a>
+                <a href="#kalkulator" class="text-sm/6 font-semibold text-gray-900">Kalkulator</a>
+            </el-popover-group>
+        </nav>
+        <el-dialog>
+            <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
+                <div tabindex="0" class="fixed inset-0 focus:outline-none">
+                    <el-dialog-panel
+                        class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10">
+                        <div class="flex items-center justify-between">
+                            <a href="#" class="-m-1.5 p-1.5 text-2xl font-bold">
+                                Deter<span class="text-red-500">math.</span>
+                            </a>
+                            <button type="button" command="close" commandfor="mobile-menu"
+                                class="-m-2.5 rounded-md p-2.5 text-gray-700">
+                                <span class="sr-only">Close menu</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    data-slot="icon" aria-hidden="true" class="size-6">
+                                    <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="mt-6 flow-root">
+                            <div class="-my-6 divide-y divide-gray-500/10">
+                                <div class="space-y-2 py-6">
+                                    <div class="-mx-3">
+                                        <el-disclosure id="products" hidden class="mt-2 block space-y-2">
+                                            <a href="#tentang"
+                                                class="block rounded-lg py-2 pr-3 pl-6 text-sm/7 font-semibold text-gray-900 hover:bg-gray-50">Tentang</a>
+                                            <a href="#kalkulator"
+                                                class="block rounded-lg py-2 pr-3 pl-6 text-sm/7 font-semibold text-gray-900 hover:bg-gray-50">Kalkulator</a>
+                                        </el-disclosure>
+                                    </div>
+                                    <a href="#tentang"
+                                        class="block rounded-lg py-2 pr-3 pl-6 text-sm/7 font-semibold text-gray-900 hover:bg-gray-50">Tentang</a>
+                                    <a href="#kalkulator"
+                                        class="block rounded-lg py-2 pr-3 pl-6 text-sm/7 font-semibold text-gray-900 hover:bg-gray-50">Kalkulator</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </el-dialog-panel>
+                </div>
+            </dialog>
+        </el-dialog>
+    </header>
+
+    <div class="relative isolate overflow-hidden bg-gray-900 py-24 sm:py-32">
+        <img src="image/20346183_tp244-bg4-05.jpg" alt=""
+            class="absolute inset-0 -z-10 size-full object-cover object-right md:object-center" />
+        <div aria-hidden="true"
+            class="hidden sm:absolute sm:-top-10 sm:right-1/2 sm:-z-10 sm:mr-10 sm:block sm:transform-gpu sm:blur-3xl">
+            <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
+                class="aspect-1097/845 w-274.25 bg-linear-to-tr from-[#ff4694] to-[#776fff] opacity-20"></div>
+        </div>
+        <div aria-hidden="true"
+            class="absolute -top-52 left-1/2 -z-10 -translate-x-1/2 transform-gpu blur-3xl sm:-top-112 sm:ml-16 sm:translate-x-0">
+            <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
+                class="aspect-1097/845 w-274.25 bg-linear-to-tr from-[#ff4694] to-[#776fff] opacity-20"></div>
+        </div>
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+            <div class="mx-auto max-w-2xl lg:mx-0">
+                <h2 class="text-3xl font-semibold tracking-tight text-white sm:text-5xl">Temukan Cara Menghitung
+                    Determinan Dengan Mudah</h2>
+            </div>
+            <div class="mx-auto mt-10 max-w-2xl lg:mx-0 lg:max-w-none">
+                <div
+                    class="grid grid-cols-1 gap-x-8 gap-y-6 text-base/7 font-semibold text-white sm:grid-cols-2 md:flex lg:gap-x-10">
+                    <button class="bg-amber-50 text-black py-2 px-4 rounded-xl cursor-pointer hover:bg-gray-300">Mulai
+                        Sekarang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tentang -->
+    <section class="py-12 px-4 mb-10" id="tentang">
+        <div class="max-w-2xl mx-auto">
+            <h1 class="text-2xl md:text-3xl text-gray-900 font-bold text-center">
+                Apa Itu Matriks?
+            </h1>
+            <div class="mt-4">
+                <p class="font-semibold text-gray-800 text-justify leading-relaxed">
+                    Matriks adalah susunan bilangan, simbol, atau ekspresi berbentuk persegi panjang yang diatur dalam
+                    baris
+                    (horizontal) dan kolom (vertikal). Matriks biasanya diapit kurung biasa "()" atau kurung siku "[]"
+                    dan
+                    digunakan untuk mempermudah penyelesaian sistem persamaan linear, pengolahan data, serta grafika
+                    komputer.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Kalkulator -->
+
+    <section class="w-full p-4 md:p-6 bg-gray-50" id="kalkulator">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-2xl md:text-3xl text-gray-800 font-bold mb-6">Kalkulator Determinan</h1>
+
+            <div class="bg-white rounded-lg shadow-sm p-4 md:p-6 w-full">
+                <div class="mb-6">
+                    <h2 class="text-lg md:text-xl text-blue-600 font-semibold mb-4">Input Matriks</h2>
+
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-medium mb-2">Ukuran Matriks:</label>
+                        <select id="matrixSize"
+                            class="w-full md:w-auto border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="2">Matriks 2×2</option>
+                            <option value="3">Matriks 3×3</option>
+                            <option value="4">Matriks 4×4</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-6 overflow-x-auto">
+                        <div class="bg-gray-50 p-4 md:p-6 rounded-lg inline-block min-w-full md:min-w-0">
+                            <div class="grid grid-cols-4 gap-2 md:gap-3">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <input type="number" value="0"
+                                    class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-2 md:gap-3 mb-6">
+                        <button
+                            class="w-full sm:w-auto px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300 transition font-medium">Nilai
+                            Acak</button>
+                        <button
+                            class="w-full sm:w-auto px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300 transition font-medium">Bersihkan
+                            Matriks</button>
+                        <button
+                            class="w-full sm:w-auto px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300 transition font-medium">Matriks
+                            Identitas</button>
+                    </div>
+                </div>
+
+                <div class="bg-gray-100 rounded-lg p-4 md:p-6">
+                    <h3 class="text-base md:text-lg font-semibold text-gray-700 mb-4">Opsi Lanjutan</h3>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Tempat Desimal:</label>
+                            <select
+                                class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                            </select>
+                        </div>
+
+                        <div class="flex items-end">
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="checkbox"
+                                    class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                <span class="text-gray-700 font-medium">Tampilkan langkah perhitungan</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 md:gap-4">
+                        <button
+                            class="flex-1 bg-blue-500 text-white font-semibold py-3 rounded-md hover:bg-blue-600 transition">Hitung
+                            Determinan</button>
+                        <button
+                            class="w-full sm:w-auto px-8 bg-gray-200 text-gray-700 font-semibold py-3 rounded-md hover:bg-gray-300 transition">Reset</button>
+                    </div>
+                </div>
+
+                <div class="mt-6">
+                    <h2 class="text-lg md:text-xl text-blue-600 font-semibold mb-4 text-center">Hasil Determinan</h2>
+
+                    <div class="bg-blue-50 border-2 border-blue-200 rounded-lg p-6 mb-6">
+                        <div class="text-center">
+                            <p class="text-gray-700 font-semibold mb-2">Nilai Determinan</p>
+                            <p class="text-3xl md:text-4xl font-bold text-blue-600">4,810.0000</p>
+                        </div>
+                    </div>
+
+                    <h3 class="text-base md:text-lg text-blue-600 font-semibold mb-4">Properti Matriks</h3>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+
+                        <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 text-center">
+                            <p class="text-gray-700 font-semibold mb-2">Dapat Dibalik</p>
+                            <p class="text-2xl md:text-3xl font-bold text-blue-600">Ya</p>
+                        </div>
+
+                        <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 text-center">
+                            <p class="text-gray-700 font-semibold mb-2">Singular</p>
+                            <p class="text-2xl md:text-3xl font-bold text-blue-600">Tidak</p>
+                        </div>
+
+                        <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 text-center">
+                            <p class="text-gray-700 font-semibold mb-2">Dimensi</p>
+                            <p class="text-2xl md:text-3xl font-bold text-blue-600">4×4</p>
+                        </div>
+                    </div>
+
+                    <div class="border-l-4 border-blue-500 bg-gray-50 p-6 rounded-r-lg">
+                        <h4 class="text-base md:text-lg text-blue-600 font-semibold mb-3">Langkah Perhitungan</h4>
+                        <div class="text-gray-700 space-y-2">
+                            <p class="text-sm md:text-base">Matriks 4×4 menggunakan ekspansi kofaktor:</p>
+                            <p class="text-sm md:text-base font-mono">det(A) = a₁₁C₁₁ + a₁₂C₁₂ + a₁₃C₁₃ + a₁₄C₁₄</p>
+                            <p class="text-sm md:text-base">Dimana Cᵢⱼ adalah kofaktor dari elemen aᵢⱼ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 md:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-6">
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Tentang</h3>
+                    <p class="text-gray-300 text-sm">Kalkulator Determinan adalah alat online gratis untuk menghitung
+                        determinan matriks hingga ukuran 4×4 dengan langkah perhitungan yang detail.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Tautan Cepat</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Cara Penggunaan</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Tutorial</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">FAQ</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Kalkulator Lainnya</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Kalkulator Matriks</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Kalkulator Invers</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Kalkulator Eigen</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Kalkulator Vektor</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 pt-6 text-center">
+                <p class="text-gray-400 text-sm">&copy; 2026 Kalkulator Determinan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
