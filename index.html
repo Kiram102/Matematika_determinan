@@ -144,13 +144,12 @@
                             class="w-full md:w-auto border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
                             <option value="2">Matriks 2×2</option>
                             <option value="3">Matriks 3×3</option>
-                            <option value="4">Matriks 4×4</option>
                         </select>
                     </div>
 
                     <div class="mb-6 overflow-x-auto">
                         <div class="bg-gray-50 p-4 md:p-6 rounded-lg inline-block min-w-full md:min-w-0">
-                            <div class="grid grid-cols-4 gap-2 md:gap-3">
+                            <div class="grid grid-cols-4 gap-2 md:gap-3" id="matrixInputs">
                                 <input type="number" value="0"
                                     class="w-full h-12 md:h-16 border border-gray-300 rounded text-center text-base md:text-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
                                 <input type="number" value="0"
@@ -190,47 +189,17 @@
                         </div>
                     </div>
 
-                    <div class="flex flex-col sm:flex-row gap-2 md:gap-3 mb-6">
-                        <button
-                            class="w-full sm:w-auto px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300 transition font-medium">Nilai
-                            Acak</button>
-                        <button
-                            class="w-full sm:w-auto px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300 transition font-medium">Bersihkan
-                            Matriks</button>
-                        <button
-                            class="w-full sm:w-auto px-4 py-2 bg-gray-200 text-gray-700 rounded-md hover:bg-gray-300 transition font-medium">Matriks
-                            Identitas</button>
-                    </div>
+
                 </div>
 
                 <div class="bg-gray-100 rounded-lg p-4 md:p-6">
-                    <h3 class="text-base md:text-lg font-semibold text-gray-700 mb-4">Opsi Lanjutan</h3>
 
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                        <div>
-                            <label class="block text-gray-700 font-medium mb-2">Tempat Desimal:</label>
-                            <select
-                                class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
-                                <option value="2">2</option>
-                                <option value="3">3</option>
-                                <option value="4">4</option>
-                                <option value="5">5</option>
-                            </select>
-                        </div>
-
-                        <div class="flex items-end">
-                            <label class="flex items-center gap-2 cursor-pointer">
-                                <input type="checkbox"
-                                    class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
-                                <span class="text-gray-700 font-medium">Tampilkan langkah perhitungan</span>
-                            </label>
-                        </div>
-                    </div>
+                    
 
                     <div class="flex flex-col sm:flex-row gap-3 md:gap-4">
-                        <button
-                            class="flex-1 bg-blue-500 text-white font-semibold py-3 rounded-md hover:bg-blue-600 transition">Hitung
-                            Determinan</button>
+                        <button id="btnHitung" class="flex-1 bg-blue-500 text-white font-semibold py-3 rounded-md hover:bg-blue-600 transition">
+                            Hitung Determinan & Invers
+                        </button>
                         <button
                             class="w-full sm:w-auto px-8 bg-gray-200 text-gray-700 font-semibold py-3 rounded-md hover:bg-gray-300 transition">Reset</button>
                     </div>
@@ -238,46 +207,41 @@
 
                 <div class="mt-6">
                     <h2 class="text-lg md:text-xl text-blue-600 font-semibold mb-4 text-center">Hasil Determinan</h2>
+                </div>
 
-                    <div class="bg-blue-50 border-2 border-blue-200 rounded-lg p-6 mb-6">
-                        <div class="text-center">
-                            <p class="text-gray-700 font-semibold mb-2">Nilai Determinan</p>
-                            <p class="text-3xl md:text-4xl font-bold text-blue-600">4,810.0000</p>
-                        </div>
-                    </div>
-
-                    <h3 class="text-base md:text-lg text-blue-600 font-semibold mb-4">Properti Matriks</h3>
-
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-
-                        <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 text-center">
-                            <p class="text-gray-700 font-semibold mb-2">Dapat Dibalik</p>
-                            <p class="text-2xl md:text-3xl font-bold text-blue-600">Ya</p>
-                        </div>
-
-                        <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 text-center">
-                            <p class="text-gray-700 font-semibold mb-2">Singular</p>
-                            <p class="text-2xl md:text-3xl font-bold text-blue-600">Tidak</p>
-                        </div>
-
-                        <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 text-center">
-                            <p class="text-gray-700 font-semibold mb-2">Dimensi</p>
-                            <p class="text-2xl md:text-3xl font-bold text-blue-600">4×4</p>
-                        </div>
-                    </div>
-
-                    <div class="border-l-4 border-blue-500 bg-gray-50 p-6 rounded-r-lg">
-                        <h4 class="text-base md:text-lg text-blue-600 font-semibold mb-3">Langkah Perhitungan</h4>
-                        <div class="text-gray-700 space-y-2">
-                            <p class="text-sm md:text-base">Matriks 4×4 menggunakan ekspansi kofaktor:</p>
-                            <p class="text-sm md:text-base font-mono">det(A) = a₁₁C₁₁ + a₁₂C₁₂ + a₁₃C₁₃ + a₁₄C₁₄</p>
-                            <p class="text-sm md:text-base">Dimana Cᵢⱼ adalah kofaktor dari elemen aᵢⱼ</p>
-                        </div>
+                <div class="bg-blue-50 border-2 border-blue-200 rounded-lg p-6 mb-6">
+                    <div class="text-center">
+                        <p class="text-gray-700 font-semibold mb-2">Nilai Determinan</p>
+                        <p id="detResult" class="text-3xl md:text-4xl font-bold text-blue-600">0</p>
                     </div>
                 </div>
+                
+                <!-- Langkah (hasil penjelasan) -->
+                <div id="stepsBox" class="border-l-4 border-blue-500 bg-gray-50 p-6 rounded-r-lg"></div>
+
+                <!-- hasil invers -->
+                <div class="mt-8">
+                    <h2 class="text-lg md:text-xl text-green-600 font-semibold mb-4 text-center">
+                        Hasil Invers
+                    </h2>
+
+                    <div class="bg-green-50 border-2 border-green-300 rounded-lg p-6 mb-6">
+                        <div class="text-center">
+                            <p class="text-gray-700 font-semibold mb-2">Matriks Invers</p>
+                            <p id="invResult" class="text-3xl md:text-4xl font-bold text-green-600 overflow-auto font-mono whitespace-pre">0</p>
+                        </div>
+                    </div>
+
+                    <!-- langkah invers -->
+                    <div id="invStepsBox" class="border-l-4 border-green-500 bg-gray-50 p-6 rounded-r-lg"></div>
+                </div>
+
             </div>
         </div>
     </section>
+
+    <script src="System/determinan.js"></script>
+    <script src="System/invers.js"></script>
 
     <!-- Footer -->
     <footer class="bg-gray-800 text-white py-8 mt-12">
@@ -316,6 +280,9 @@
             </div>
         </div>
     </footer>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
 
 </body>
 
